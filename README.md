@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-daily-doodle — Forge app — offline, single-file, no account, no telemetry." width="100%">
+  <img src="assets/readme/card.svg" alt="app-daily-doodle — A prompt a day, a drawing a day, no skill required." width="100%">
 </p>
 <!-- visual:end -->
 
