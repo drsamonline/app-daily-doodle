@@ -1,5 +1,11 @@
 # Daily Doodle
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-daily-doodle — A prompt a day, a drawing a day, no skill required." width="100%">
+</p>
+<!-- visual:end -->
+
 One drawing prompt a day. The drawing is kept; **the streak counts only the days you actually drew.**
 
 - **Demo:** https://drsamonline.github.io/app-daily-doodle/play/index.html
