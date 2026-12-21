@@ -67,6 +67,12 @@ node tests/ui-tests.js        # the page in jsdom — 18 assertions
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+71 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026, all red: two doodles on one date (3 failures), today never a gap
 (1), `previous` not restricted to earlier days (3), a broken book starting empty (4), a share card carrying
 a rank (1), and a stroke-less doodle accepted (2).
